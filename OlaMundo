@@ -1,0 +1,47 @@
+using System;
+
+namespace OlaMundo2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int num1 = 2;
+            int num2 = 3;
+            int resultado = num1 + num2;
+            Console.WriteLine(+resultado);
+            Console.WriteLine("2 X 3 é " + (2 * 3));
+            Console.WriteLine(Math.PI);
+
+            // declaração de variaveis 
+            // tipoDoDado nomedaVariavel
+            // int (número inteiro -> 0)
+            // double (número real -> 0.00)
+            // bool (valor logico -> V/F)
+            // char (uma unica letra -> 's')
+            // string (cadeia de caracteries -> "Elias lindo!")
+            int idade = 16;
+            string nome = "Pietro";
+
+            Console.WriteLine("Ola " + nome + ", você tem " + (idade) + " anos!");
+
+
+            int numero = 3;
+
+            Console.WriteLine("seu número é: " + (numero));
+            Console.WriteLine("seu antecessor é: " + (numero - 1));
+            Console.WriteLine("seu sucessor é: " + (numero + 1));
+
+            int numero1 = 13;
+            int numero2 = 32;
+
+            double auq1 = Math.Pow(numero1, 2) + Math.Pow(numero2, 2);
+            double auq2 = Math.Pow(numero1 + numero2, 2);
+
+            Console.WriteLine($"Números escolhidos: {numero1} e {numero2}");
+            Console.WriteLine($"A soma dos quadrados é: {auq1}");
+            Console.WriteLine($"O quadrado da soma é: {auq2}");
+
+        }
+    }
+}
